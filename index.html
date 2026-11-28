@@ -1,0 +1,473 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!--  Inicio - fonte Archivo -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <!--  Inicio - fonte Noto Sans -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <!-- Bootstrap 5.3 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" 
+        integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <!-- Bootstrap 5.3 JS Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" 
+        integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous" defer></script>
+    <!-- Fim - bootstrap -->
+    <link rel="stylesheet" href="css/style.css">
+    <title>PANNA Fleet</title>
+</head>
+<body>
+
+    <!-- Barra de navegação superior (fixa) -->
+    <nav class="barra-navegacao">
+        <button type="button" class="botao-menu" aria-label="Abrir/fechar menu" aria-controls="menu-lateral">
+            <img src="assets/icon-menu.svg" width="22" height="22" alt="menu">
+        </button>
+        <div class="marca">
+            <div class="logo">P</div>
+            <span class="nome-marca">PANNA <span>FLEET</span></span>
+        </div>
+        <div class="setor">
+            <img src="assets/dot-header.svg" width="7" height="7" alt="dot">
+            <span>Gestão de Frota</span>
+        </div>
+    </nav>
+
+    <div class="container-fluid p-0">
+        <div class="row g-0">
+
+            <!-- Menu lateral (no celular vira offcanvas) -->
+            <aside class="col-auto menu-lateral offcanvas-lg offcanvas-start" id="menu-lateral"
+                aria-label="Menu principal">
+                <div class="conteudo-menu">
+                    <ul>
+                        <li><a class="item-menu ativo" href="index.html" aria-current="page"><img
+                                    src="assets/icon-home.svg" width="20" height="20" alt="">Visão geral</a></li>
+                        <li><a class="item-menu" href="minhas-reservas.html"><img src="assets/menu-reserva.png"
+                                    width="20" height="20" alt="">Minhas Reservas</a></li>
+                        <li><a class="item-menu manutencao" href="manutencao.html"><img src="assets/icon-manutencao.png"
+                                    width="20" height="20" alt="">Manutenção</a></li>
+                        <li><a class="item-menu" href="ranking.html"><img src="assets/icon-users.svg" width="20"
+                                    height="20" alt="">Ranking</a></li>
+                    </ul>
+
+                    <div class="rodape-usuario">
+                        <div class="avatar">V</div>
+                        <div class="dados-usuario">
+                            <span class="nome-usuario">Victor</span>
+                            <span class="cargo-usuario">Colaborador</span>
+                        </div>
+                        <a class="sair" href="login.html"><img src="assets/icon-logout.svg" width="17" height="17"
+                                alt="">SAIR</a>
+                    </div>
+                </div>
+            </aside>
+
+            <!-- Conteúdo da tela: troque este bloco pelo conteúdo de cada página -->
+            <main class="col conteudo-principal">
+
+                <!-- Introdução da página -->
+                <section class="introducao">
+                    <div class="texto-introducao">
+                        <span class="caminho">OPERAÇÕES / VISÃO GERAL</span>
+                        <h1>Visão geral</h1>
+                        <p>Reserve, empreste e acompanhe os carros do seu departamento</p>
+                    </div>
+                    
+                </section>
+
+                <!-- Indicadores -->
+                <section class="resumo">
+                    <div class="row row-cols-1 row-cols-sm-2 row-cols-xl-4">
+                        <div class="col">
+                            <a class="indicador" href="#" data-bs-toggle="modal"
+                        data-bs-target="#modal-checklist">
+                                <span class="rotulo">Carro agendado</span>
+                                <span class="numero">Polo&nbsp;&nbsp;DEF-2E34</span>
+                                <span class="dica"><img src="assets/dot-1.svg" width="6" height="6" alt="">Clique para devolver</span>
+                            </a>
+                        </div>
+                        <div class="col">
+                            <a class="indicador"  href="#" data-bs-toggle="modal"
+                        data-bs-target="#modal-emprestimo">
+                                <span class="rotulo">Pedidos para você</span>
+                                <span class="numero">1</span>
+                                <span class="dica"><img src="assets/dot-2.svg" width="6" height="6" alt="">Elaine quer a Strada</span>
+                            </a>
+                        </div>
+                        <div class="col">
+                            <a class="indicador" href="manutencao.html">
+                                <span class="rotulo">Meu carro: Strada</span>
+                                <span class="numero">770 km</span>
+                                <span class="dica"><img src="assets/dot-2.svg" width="6" height="6" alt="">até a próxima troca de óleo</span>
+                            </a>
+                        </div>
+                        <div class="col">
+                            <a class="indicador" href="#" data-bs-toggle="modal"
+                        data-bs-target="#modal-manutencao">
+                                <span class="rotulo">Manutenções Pendentes</span>
+                                <span class="numero">2</span>
+                                <span class="dica"><img src="assets/dot-1.svg" width="6" height="6" alt="">Clique para registrar manutenção</span>
+                            </a>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Tabela da frota -->
+                <section class="painel" id="frota">
+                    <div class="cabecalho-painel">
+                        <div class="titulo-painel">
+                            <h2>Frota do departamento</h2>
+                            <span>4 registros encontrados</span>
+                        </div>
+
+                        <div class="ferramentas">
+                            <label class="busca">
+                                <img src="assets/icon-search.svg" width="18" height="18" alt="lupa">
+                                <input type="search" placeholder="Buscar carro">
+                            </label>
+                            <select class="form-select filtro-situacao" aria-label="Filtrar por situação">
+                                <option value="">Todas as situações</option>
+                                <option value="disponivel">Disponível</option>
+                                <option value="em-uso">Em uso</option>
+                                <option value="manutencao">Manutenção</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="table-responsive">
+                        <table class="table tabela-frota mb-0">
+                            <thead>
+                                <tr>
+                                    <th>Carro</th>
+                                    <th>Responsável</th>
+                                    <th>Placa</th>
+                                    <th>KM</th>
+                                    <th>Situação</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr data-situacao="em-uso">
+                                    <td class="celula-carro">Polo</td>
+                                    <td class="celula-suave">Fernanda</td>
+                                    <td class="celula-suave">DEF-2E34</td>
+                                    <td class="celula-km">31.480 km</td>
+                                    <td><span class="situacao em-uso"><img src="assets/dot-em-uso.svg" width="5" height="5" alt="">Em uso</span></td>
+                                </tr>
+                                <tr data-situacao="disponivel">
+                                    <td class="celula-carro">Gol</td>
+                                    <td class="celula-suave">Sem responsável fixo</td>
+                                    <td class="celula-suave">GHI-3F45</td>
+                                    <td class="celula-km">52.910 km</td>
+                                    <td><span class="situacao disponivel"><img src="assets/dot-disponivel.svg" width="5" height="5" alt="">Disponível</span></td>
+                                </tr>
+                                <tr data-situacao="disponivel">
+                                    <td class="celula-carro">Strada</td>
+                                    <td class="celula-suave">Você</td>
+                                    <td class="celula-suave">ABC-1D23</td>
+                                    <td class="celula-km">48.230 km</td>
+                                    <td><span class="situacao disponivel"><img src="assets/dot-disponivel.svg" width="5" height="5" alt="">Disponível</span></td>
+                                </tr>
+                                <tr data-situacao="manutencao">
+                                    <td class="celula-carro">Carro 4</td>
+                                    <td class="celula-suave">Sem responsável fixo</td>
+                                    <td class="celula-suave">JKL-4G56</td>
+                                    <td class="celula-km">60.075 km</td>
+                                    <td><span class="situacao manutencao"><img src="assets/dot-manutencao.svg" width="5" height="5" alt="">Manutenção</span></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </section>
+
+            </main>
+
+        </div>
+    </div>
+
+    <!-- Modal: Checklist de devolução -->
+    <div class="modal fade modal-checklist" id="modal-checklist" aria-labelledby="titulo-modal-checklist" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content conteudo-modal">
+
+                <div class="cabecalho-checklist">
+                    <div>
+                        <h2 id="titulo-modal-checklist">Checklist de devolução</h2>
+                        <p class="subtitulo-checklist">Strada · emprestada por Victor · retorno previsto 12h</p>
+                    </div>
+                    <button type="button" class="botao-fechar" data-bs-dismiss="modal" aria-label="Fechar">✕</button>
+                </div>
+
+                <form class="formulario-checklist" action="#" method="post">
+                    <div class="grupo-checklist">
+                        <label for="km-final">Km atual</label>
+                        <input type="text" id="km-final" class="campo-checklist" placeholder="Ex.: 48.310"
+                            inputmode="numeric" required>
+                        <span class="dica-km">Km ao sair: 48.230</span>
+                    </div>
+
+                    <div class="grupo-checklist">
+                        <span class="rotulo-checklist">Nível do combustível</span>
+                        <div class="opcoes-combustivel">
+                            <label class="opcao-combustivel">
+                                <input type="radio" name="combustivel" value="reserva">
+                                <span class="botao-combustivel">Reserva</span>
+                            </label>
+                            <label class="opcao-combustivel">
+                                <input type="radio" name="combustivel" value="1/4">
+                                <span class="botao-combustivel">1/4</span>
+                            </label>
+                            <label class="opcao-combustivel">
+                                <input type="radio" name="combustivel" value="1/2">
+                                <span class="botao-combustivel">1/2</span>
+                            </label>
+                            <label class="opcao-combustivel">
+                                <input type="radio" name="combustivel" value="3/4" checked>
+                                <span class="botao-combustivel">3/4</span>
+                            </label>
+                            <label class="opcao-combustivel">
+                                <input type="radio" name="combustivel" value="cheio">
+                                <span class="botao-combustivel">Cheio</span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <div class="grupo-checklist">
+                        <span class="rotulo-checklist">Conferência</span>
+                        <div class="lista-conferencia">
+                            <label class="item-conferencia">
+                                <span>Interior limpo e sem pertences</span>
+                                <input type="checkbox" name="conferencia" value="interior" checked>
+                            </label>
+                            <label class="item-conferencia">
+                                <span>Chave e documento no lugar</span>
+                                <input type="checkbox" name="conferencia" value="chave" checked>
+                            </label>
+                            <label class="item-conferencia">
+                                <span>Pneus e Luzes sem alertas</span>
+                                <input type="checkbox" name="conferencia" value="pneus" checked>
+                            </label>
+                            <label class="item-conferencia">
+                                <span>Sem avarias novas</span>
+                                <input type="checkbox" name="conferencia" value="avarias">
+                            </label>
+                        </div>
+                    </div>
+
+                    <div class="grupo-checklist">
+                        <label for="observacoes-avarias">Observações e avarias</label>
+                        <textarea id="observacoes-avarias" class="campo-observacoes"
+                            placeholder="Descreva riscos, batidas ou problemas"></textarea>
+                    </div>
+
+                    <label class="btn botao-anexar-foto">
+                        <span>Anexar foto</span>
+                        <input type="file" accept="image/*" hidden>
+                    </label>
+
+                    <p class="aviso-devolucao">O responsável pelo carro será avisado da devolução.</p>
+
+                    <button type="submit" class="btn botao-confirmar-devolucao">Confirmar devolução</button>
+                </form>
+
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal: Pedido de empréstimo -->
+    <div class="modal fade modal-emprestimo" id="modal-emprestimo" aria-labelledby="titulo-modal-emprestimo" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content conteudo-modal">
+
+                <div class="cabecalho-emprestimo">
+                    <span class="selo-emprestimo">Pedido de empréstimo</span>
+                    <button type="button" class="botao-fechar" data-bs-dismiss="modal" aria-label="Fechar">✕</button>
+                </div>
+
+                <h2 id="titulo-modal-emprestimo">Elaine quer usar o carro 3</h2>
+
+                <dl class="dados-emprestimo">
+                    <div>
+                        <dt>Destino</dt>
+                        <dd>Campinas</dd>
+                    </div>
+                    <div>
+                        <dt>Período</dt>
+                        <dd>Amanhã, 09h-12h</dd>
+                    </div>
+                </dl>
+
+                <div class="acoes-emprestimo">
+                    <button type="button" class="btn botao-aprovar">Sim, emprestar</button>
+                    <button type="button" class="btn botao-recusar" data-bs-toggle="modal"
+                        data-bs-target="#modal-recusa">Não</button>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal: Recusar pedido de empréstimo -->
+    <div class="modal fade modal-emprestimo modal-recusa" id="modal-recusa" aria-labelledby="titulo-modal-recusa" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content conteudo-modal">
+
+                <div class="cabecalho-emprestimo">
+                    <span class="selo-emprestimo">Pedido de empréstimo</span>
+                    <button type="button" class="botao-fechar" data-bs-dismiss="modal" aria-label="Fechar">✕</button>
+                </div>
+
+                <h2 id="titulo-modal-recusa">Elaine quer usar o carro 3</h2>
+
+                <dl class="dados-emprestimo">
+                    <div>
+                        <dt>Destino</dt>
+                        <dd>Campinas</dd>
+                    </div>
+                    <div>
+                        <dt>Período</dt>
+                        <dd>Amanhã, 09h-12h</dd>
+                    </div>
+                </dl>
+
+                <div class="acoes-emprestimo">
+                    <button type="button" class="btn botao-aprovar">Sim, emprestar</button>
+                    <button type="button" class="btn botao-recusar" aria-pressed="true">Não</button>
+                </div>
+
+                <form class="formulario-recusa" action="#" method="post">
+                    <span class="rotulo-recusa">Motivo da recusa</span>
+
+                    <div class="lista-motivos">
+                        <label class="opcao-motivo">
+                            <span>Estou utilizando o dia todo</span>
+                            <input type="radio" name="motivo-recusa" value="utilizando" checked>
+                        </label>
+
+                        <label class="opcao-motivo">
+                            <span>Carro está na manutenção</span>
+                            <input type="radio" name="motivo-recusa" value="manutencao">
+                        </label>
+
+                        <label class="opcao-motivo">
+                            <span>Outro</span>
+                            <input type="radio" name="motivo-recusa" value="outro">
+                        </label>
+                    </div>
+
+                    <input type="text" class="campo-motivo" placeholder="Descreva o motivo"
+                        aria-label="Descreva o motivo">
+
+                    <button type="submit" class="btn botao-confirmar-recusa">Confirmar recusa</button>
+                </form>
+
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal: Registrar manutenção -->
+    <div class="modal fade modal-manutencao" id="modal-manutencao" aria-labelledby="titulo-modal-manutencao" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content conteudo-modal">
+
+                <div class="cabecalho-manutencao">
+                    <div>
+                        <h2 id="titulo-modal-manutencao">Registrar manutenção</h2>
+                        <p class="subtitulo-manutencao">Strada · ABC-1D23</p>
+                    </div>
+                    <button type="button" class="botao-fechar" data-bs-dismiss="modal" aria-label="Fechar">✕</button>
+                </div>
+
+                <form class="formulario-manutencao" action="#" method="post">
+                    <div class="grupo-manutencao">
+                        <span class="rotulo-manutencao">Tipo de manutenção</span>
+                        <div class="opcoes-tipo">
+                            <label class="opcao-tipo">
+                                <input type="radio" name="tipo-manutencao" value="lavagem" checked>
+                                <span class="botao-tipo">Lavagem</span>
+                            </label>
+                            <label class="opcao-tipo">
+                                <input type="radio" name="tipo-manutencao" value="oleo">
+                                <span class="botao-tipo">Troca de óleo</span>
+                            </label>
+                            <label class="opcao-tipo">
+                                <input type="radio" name="tipo-manutencao" value="revisao">
+                                <span class="botao-tipo">Revisão geral</span>
+                            </label>
+                            <label class="opcao-tipo">
+                                <input type="radio" name="tipo-manutencao" value="pneus">
+                                <span class="botao-tipo">Pneus</span>
+                            </label>
+                            <label class="opcao-tipo">
+                                <input type="radio" name="tipo-manutencao" value="documentos">
+                                <span class="botao-tipo">Documentos</span>
+                            </label>
+                            <label class="opcao-tipo">
+                                <input type="radio" name="tipo-manutencao" value="outro">
+                                <span class="botao-tipo">Outro</span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <div class="linha-manutencao">
+                        <div class="grupo-manutencao">
+                            <label for="data-manutencao">Data</label>
+                            <label class="campo-data-manutencao">
+                                <input type="text" id="data-manutencao" placeholder="dd/mm/aaaa"
+                                    inputmode="numeric" required>
+                                <img src="assets/icon-calendario.svg" alt="calendário">
+                            </label>
+                        </div>
+
+                        <div class="grupo-manutencao">
+                            <label for="km-manutencao">Km atual</label>
+                            <input type="text" id="km-manutencao" class="campo-manutencao compacto"
+                                placeholder="Ex.: 48.310" inputmode="numeric" required>
+                        </div>
+                    </div>
+
+                    <div class="grupo-manutencao">
+                        <label for="local-manutencao">Local ou oficina</label>
+                        <input type="text" id="local-manutencao" class="campo-manutencao"
+                            placeholder="Ex.: Lava-rápido, oficina credenciada">
+                    </div>
+
+                    <div class="grupo-manutencao">
+                        <label for="valor-manutencao">Valor (opcional)</label>
+                        <input type="text" id="valor-manutencao" class="campo-manutencao" placeholder="R$ 0,00"
+                            inputmode="decimal">
+                    </div>
+
+                    <div class="grupo-manutencao">
+                        <label for="observacoes-manutencao">Observações</label>
+                        <textarea id="observacoes-manutencao" class="campo-observacoes"
+                            placeholder="Descreva o serviço feito"></textarea>
+                    </div>
+
+                    <label class="btn botao-anexar-foto">
+                        <span>Anexar foto</span>
+                        <input type="file" accept="image/*" hidden>
+                    </label>
+
+                    <p class="aviso-manutencao">A lavagem reinicia a contagem de 31 dias. A troca de óleo reinicia a
+                        contagem de km.</p>
+
+                    <div class="acoes-manutencao">
+                        <button type="button" class="btn botao-cancelar-manutencao"
+                            data-bs-dismiss="modal">Cancelar</button>
+                        <button type="submit" class="btn botao-salvar-manutencao">Salvar registro</button>
+                    </div>
+                </form>
+
+            </div>
+        </div>
+    </div>
+
+    <script src="js/main.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!--  Inicio - fonte Archivo -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <!--  Inicio - fonte Noto Sans -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <!-- Bootstrap 5.3 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <!-- Bootstrap 5.3 JS Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"
+        defer></script>
+    <!-- CSS próprio depois do Bootstrap para poder sobrescrevê-lo -->
+    <link rel="stylesheet" href="css/style.css">
+    <title>Manutenção · Panna Fleet</title>
+</head>
+
+<body>
+
+    <!-- Barra de navegação superior (fixa) -->
+    <nav class="barra-navegacao">
+        <button type="button" class="botao-menu" aria-label="Abrir/fechar menu" aria-controls="menu-lateral">
+            <img src="assets/icon-menu.svg" width="22" height="22" alt="menu">
+        </button>
+        <div class="marca">
+            <div class="logo">P</div>
+            <span class="nome-marca">PANNA <span>FLEET</span></span>
+        </div>
+        <div class="setor">
+            <img src="assets/dot-header.svg" width="7" height="7" alt="dot">
+            <span>Gestão de Frota</span>
+        </div>
+    </nav>
+
+    <div class="container-fluid p-0">
+        <div class="row g-0">
+
+            <!-- Menu lateral (no celular vira offcanvas) -->
+            <aside class="col-auto menu-lateral offcanvas-lg offcanvas-start" id="menu-lateral" tabindex="-1"
+                aria-label="Menu principal">
+                <div class="conteudo-menu">
+                    <ul>
+                        <li><a class="item-menu" href="index.html"><img src="assets/icon-home.svg" width="20"
+                                    height="20" alt="">Visão geral</a></li>
+                        <li><a class="item-menu" href="minhas-reservas.html"><img src="assets/menu-reserva.png"
+                                    width="20" height="20" alt="">Minhas Reservas</a></li>
+                        <li><a class="item-menu manutencao ativo" href="manutencao.html" aria-current="page"><img
+                                    src="assets/icon-manutencao.png" width="20" height="20" alt="">Manutenção</a></li>
+                        <li><a class="item-menu" href="ranking.html"><img src="assets/icon-users.svg" width="20"
+                                    height="20" alt="">Ranking</a></li>
+                    </ul>
+
+                    <div class="rodape-usuario">
+                        <div class="avatar">V</div>
+                        <div class="dados-usuario">
+                            <span class="nome-usuario">Victor</span>
+                            <span class="cargo-usuario">Colaborador</span>
+                        </div>
+                        <a class="sair" href="login.html"><img src="assets/icon-logout.svg" width="17" height="17"
+                                alt="">SAIR</a>
+                    </div>
+                </div>
+            </aside>
+
+            <!-- Conteúdo da tela: troque este bloco pelo conteúdo de cada página -->
+            <main class="col conteudo-principal">
+
+                <!-- Introdução da página -->
+                <section class="introducao">
+                    <div class="texto-introducao">
+                        <span class="caminho">OPERAÇÕES / MANUTENÇÃO</span>
+                        <div class="titulo-introducao">
+                            <h1>Manutenção: Strada</h1>
+                        </div>
+                    </div>
+                    <div class="acoes-introducao">
+                        <button type="button" class="botao-reservar" data-bs-toggle="modal"
+                            data-bs-target="#modal-manutencao">Registrar manutenção</button>
+                    </div>
+                </section>
+
+                <!-- Informações do veículo, condutor, combustível e alertas -->
+                <section class="painel-manutencao">
+                    <div class="bloco-manutencao veiculo">
+                        <h2>Veículo</h2>
+                        <dl class="lista-dados">
+                            <div>
+                                <dt>Modelo</dt>
+                                <dd>Strada</dd>
+                            </div>
+                            <div>
+                                <dt>Placa</dt>
+                                <dd>ABC-1D23</dd>
+                            </div>
+                            <div>
+                                <dt>Status</dt>
+                                <dd><span class="etiqueta disponivel">Disponivel</span></dd>
+                            </div>
+                            <div>
+                                <dt>Km atual</dt>
+                                <dd>48.320 km</dd>
+                            </div>
+                            <div>
+                                <dt>Usuário</dt>
+                                <dd>Victor</dd>
+                            </div>
+                        </dl>
+                    </div>
+
+                    <div class="coluna-meio">
+                        <div class="bloco-manutencao cnh">
+                            <h2>CNH do Condutor</h2>
+                            <dl class="lista-dados">
+                                <div>
+                                    <dt>Nome</dt>
+                                    <dd>Victor</dd>
+                                </div>
+                                <div>
+                                    <dt>Número</dt>
+                                    <dd>•••••• 4521</dd>
+                                </div>
+                                <div>
+                                    <dt>Categoria</dt>
+                                    <dd>B</dd>
+                                </div>
+                                <div>
+                                    <dt>Validade</dt>
+                                    <dd>03/2028</dd>
+                                </div>
+                            </dl>
+                        </div>
+
+                        <div class="bloco-manutencao vale">
+                            <h2>Vale Combustível</h2>
+                            <dl class="lista-dados">
+                                <div>
+                                    <dt>Saldo</dt>
+                                    <dd>R$ 180 de R$ 300</dd>
+                                </div>
+                            </dl>
+                            <div class="barra-progresso" role="progressbar" aria-label="Saldo do vale combustível"
+                                aria-valuenow="180" aria-valuemin="0" aria-valuemax="300">
+                                <div class="preenchimento" style="width: 61.35%;"></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="bloco-manutencao alertas">
+                        <h2>Alertas e Documentação</h2>
+                        <dl class="lista-dados">
+                            <div>
+                                <dt>Troca de óleo</dt>
+                                <dd><span class="etiqueta alerta">Em 770 km</span></dd>
+                            </div>
+                        </dl>
+                        <div class="barra-progresso" role="progressbar" aria-label="Progresso até a troca de óleo"
+                            aria-valuenow="80" aria-valuemin="0" aria-valuemax="100">
+                            <div class="preenchimento" style="width: 79.67%;"></div>
+                        </div>
+                        <dl class="lista-dados">
+                            <div>
+                                <dt>Lavagem mensal</dt>
+                                <dd><span class="etiqueta alerta">Em 6 dias</span></dd>
+                            </div>
+                            <div>
+                                <dt>Seguro</dt>
+                                <dd><span class="etiqueta em-dia">Em dia</span></dd>
+                            </div>
+                        </dl>
+                    </div>
+                </section>
+
+                <!-- Histórico recente de manutenções -->
+                <section class="historico" id="historico">
+                    <h2>Histórico recente</h2>
+                    <ul class="lista-historico">
+                        <li>
+                            <span class="data-historico">04/10</span>
+                            <span class="servico-historico">Lavagem</span>
+                            <span class="km-historico">47.900 km</span>
+                            <span class="autor-historico">Registrado por Victor</span>
+                        </li>
+                        <li>
+                            <span class="data-historico">15/09</span>
+                            <span class="servico-historico">Troca de óleo</span>
+                            <span class="km-historico">44.000 km</span>
+                            <span class="autor-historico">Registrado por Victor</span>
+                        </li>
+                        <li>
+                            <span class="data-historico">15/09</span>
+                            <span class="servico-historico">Troca de óleo</span>
+                            <span class="km-historico">41.100 km</span>
+                            <span class="autor-historico">Registrado por Victor</span>
+                        </li>
+                    </ul>
+                </section>
+
+            </main>
+
+        </div>
+    </div>
+
+    <!-- Modal: Registrar manutenção -->
+    <div class="modal fade modal-manutencao" id="modal-manutencao" aria-labelledby="titulo-modal-manutencao" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content conteudo-modal">
+
+                <div class="cabecalho-manutencao">
+                    <div>
+                        <h2 id="titulo-modal-manutencao">Registrar manutenção</h2>
+                        <p class="subtitulo-manutencao">Strada · ABC-1D23</p>
+                    </div>
+                    <button type="button" class="botao-fechar" data-bs-dismiss="modal" aria-label="Fechar">✕</button>
+                </div>
+
+                <form class="formulario-manutencao" action="#" method="post">
+                    <div class="grupo-manutencao">
+                        <span class="rotulo-manutencao">Tipo de manutenção</span>
+                        <div class="opcoes-tipo">
+                            <label class="opcao-tipo">
+                                <input type="radio" name="tipo-manutencao" value="lavagem" checked>
+                                <span class="botao-tipo">Lavagem</span>
+                            </label>
+                            <label class="opcao-tipo">
+                                <input type="radio" name="tipo-manutencao" value="oleo">
+                                <span class="botao-tipo">Troca de óleo</span>
+                            </label>
+                            <label class="opcao-tipo">
+                                <input type="radio" name="tipo-manutencao" value="revisao">
+                                <span class="botao-tipo">Revisão geral</span>
+                            </label>
+                            <label class="opcao-tipo">
+                                <input type="radio" name="tipo-manutencao" value="pneus">
+                                <span class="botao-tipo">Pneus</span>
+                            </label>
+                            <label class="opcao-tipo">
+                                <input type="radio" name="tipo-manutencao" value="documentos">
+                                <span class="botao-tipo">Documentos</span>
+                            </label>
+                            <label class="opcao-tipo">
+                                <input type="radio" name="tipo-manutencao" value="outro">
+                                <span class="botao-tipo">Outro</span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <div class="linha-manutencao">
+                        <div class="grupo-manutencao">
+                            <label for="data-manutencao">Data</label>
+                            <label class="campo-data-manutencao">
+                                <input type="text" id="data-manutencao" placeholder="dd/mm/aaaa"
+                                    inputmode="numeric" required>
+                                <img src="assets/icon-calendario.svg" alt="calendário">
+                            </label>
+                        </div>
+
+                        <div class="grupo-manutencao">
+                            <label for="km-manutencao">Km atual</label>
+                            <input type="text" id="km-manutencao" class="campo-manutencao compacto"
+                                placeholder="Ex.: 48.310" inputmode="numeric" required>
+                        </div>
+                    </div>
+
+                    <div class="grupo-manutencao">
+                        <label for="local-manutencao">Local ou oficina</label>
+                        <input type="text" id="local-manutencao" class="campo-manutencao"
+                            placeholder="Ex.: Lava-rápido, oficina credenciada">
+                    </div>
+
+                    <div class="grupo-manutencao">
+                        <label for="valor-manutencao">Valor (opcional)</label>
+                        <input type="text" id="valor-manutencao" class="campo-manutencao" placeholder="R$ 0,00"
+                            inputmode="decimal">
+                    </div>
+
+                    <div class="grupo-manutencao">
+                        <label for="observacoes-manutencao">Observações</label>
+                        <textarea id="observacoes-manutencao" class="campo-observacoes"
+                            placeholder="Descreva o serviço feito"></textarea>
+                    </div>
+
+                    <label class="btn botao-anexar-foto">
+                        <span>Anexar foto</span>
+                        <input type="file" accept="image/*" hidden>
+                    </label>
+
+                    <p class="aviso-manutencao">A lavagem reinicia a contagem de 31 dias. A troca de óleo reinicia a
+                        contagem de km.</p>
+
+                    <div class="acoes-manutencao">
+                        <button type="button" class="btn botao-cancelar-manutencao"
+                            data-bs-dismiss="modal">Cancelar</button>
+                        <button type="submit" class="btn botao-salvar-manutencao">Salvar registro</button>
+                    </div>
+                </form>
+
+            </div>
+        </div>
+    </div>
+
+    <script src="js/main.js" defer></script>
+</body>
+
+</html>
